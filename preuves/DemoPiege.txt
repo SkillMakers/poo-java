@@ -1,0 +1,3 @@
+$ java poo.piege.DemoPiege
+rectangle : surface 50.0 (attendu 50.0)
+carre     : surface 100.0 (attendu 50.0)

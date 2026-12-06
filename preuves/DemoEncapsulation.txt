@@ -1,0 +1,8 @@
+$ java poo.encapsulation.DemoEncapsulation
+1. Attribut public
+   solde d'Alice : -1000000
+2. Attribut prive
+   retirer(1000000) : solde insuffisant
+   solde d'Alice : 100
+3. Deux variables, un seul objet
+   a : 150 ; b : 150 ; a == b : true

@@ -1,0 +1,5 @@
+$ java poo.heritage.DemoHeritage
+Bob : 1030 euros (epargne a 3 %)
+apres retrait de 500 : 530
+retirer(10000) : solde insuffisant
+vu comme un Compte : Bob : 530 euros (epargne a 3 %)

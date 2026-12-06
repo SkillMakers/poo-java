@@ -1,0 +1,6 @@
+$ javac poo/formes/*.java   (avec new Forme("forme"))
+poo\formes\EssaiAbstraite.java:4: error: Forme is abstract; cannot be instantiated
+    Forme f = new Forme("forme");
+              ^
+1 error
+(compilation refusee, code 1)

@@ -1,0 +1,9 @@
+$ java poo.formes.DemoFormes
+rectangle  surface  12,00   perimetre  14,00
+cercle     surface  12,57   perimetre  12,57
+triangle   surface   6,00   perimetre  12,00
+surface totale : 30,57
+triees par surface : [triangle, rectangle, cercle]
+sans polymorphisme, un carre : 
+   forme inconnue : carre
+avec polymorphisme, un carre : 4,00

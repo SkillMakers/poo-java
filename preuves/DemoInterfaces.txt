@@ -1,0 +1,5 @@
+$ java poo.interfaces.DemoInterfaces
+2 x clavier                HT   80,00   TTC   96,00
+1 x souris                 HT   15,00   TTC   18,00
+hebergement web (12 mois)  HT  120,00   TTC  144,00
+total TTC : 258,00
